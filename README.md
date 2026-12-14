@@ -72,7 +72,7 @@ Collaboratively built by:
 
 * **Joseph Aurelio Hendarto**
   * Role: *Feature Development & Application Logic*
-  * Contributions: Developed and integrated core application features, favorite system, and automated calorie calculator logic.
+  * Contributions: Developed and integrated core application features, favorite system, and total calorie information.
 
 * **[maxwellcandra](https://github.com/maxwellcandra)**
   * Role: *UI/UX Design & Implementation*
